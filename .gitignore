@@ -1,0 +1,7 @@
+.godot/
+.import/
+export_credentials.cfg
+*.zip
+.DS_Store
+Thumbs.db
+*.tmp
